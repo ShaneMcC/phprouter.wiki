@@ -1,4 +1,3 @@
-# Example Usage
 This article attempts to give some examples on how to use this library for your own purposes.
 
 ## Getting Data
