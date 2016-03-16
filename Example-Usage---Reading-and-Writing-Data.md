@@ -11,6 +11,8 @@ The most simple use case, is getting data from a device.
 
 	// Create a new instance of the HPProcurve device.
 	// Specify the host, username, password and connection type
+	// 
+	// The connection type can be "ssh" or "telnet"
 	$r = new HPProcurve('192.168.102.7', 'operator', 'password', 'ssh');
 
 	try {
