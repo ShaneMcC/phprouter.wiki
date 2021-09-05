@@ -9,6 +9,8 @@ The most simple use case, is getting data from a device.
 	// Include the init file, this includes any other files required.
 	require_once(dirname(__FILE__) . "/PHPRouter.php");
 
+	use ShaneMcC\PhpRouter\Implementations\HPProcurve;
+
 	// Create a new instance of the HPProcurve device.
 	// Specify the host, username, password and connection type
 	// 
@@ -48,6 +50,8 @@ Although this library is primarily designed for retrieving data, Writing data is
 ```php
 <?php
 	require_once(dirname(__FILE__) . "/PHPRouter.php");
+
+	use ShaneMcC\PhpRouter\Implementations\HPProcurve;
 
 	// Create a new instance of the HPProcurve device.
 	// Specify the host, username, password and connection type
@@ -131,6 +135,7 @@ This can be handled as well:
 ```php
 <?php
 	require_once(dirname(__FILE__) . "/PHPRouter.php");
+	use ShaneMcC\PhpRouter\Implementations\HPProcurve;
 	$r = new HPProcurve('192.168.102.7', 'operator', 'password', 'ssh');
 	try {
 		$r->connect();
